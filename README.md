@@ -58,8 +58,3 @@ go test ./...
 ```
 
 ---
-
-## Authors
-
-- Youssef Hazem
-- Ali Hesham
